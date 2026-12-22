@@ -14,3 +14,9 @@ validate:
     claude plugin validate plugin --strict
 
 check: install test typecheck validate
+
+release bump: check
+    release-this {{bump}}
+
+push-release:
+    release-this --push
